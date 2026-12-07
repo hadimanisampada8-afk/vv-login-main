@@ -33,7 +33,7 @@ try {
   await mongoose.connect(mongoUri);
   console.log("✅ Connected to MongoDB Atlas");
   app.listen(PORT, () => {
-    console.log(`🚀 VV Login is running at http://localhost:${PORT}`);
+    console.log(`🚀 VV Login is running at http://surubhi.duckdns.org:${PORT}`);
   });
 } catch (err) {
   const message = err instanceof Error ? err.message : String(err);
