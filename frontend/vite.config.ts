@@ -8,7 +8,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      "/api": "http://surubhi.duckdns.org:3000"
+      "/api": "http://localhost:5173"
     }
   }
 });
